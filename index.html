@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Be My Twinnig For Eid ❤️</title>
+
+<style>
+body{
+    text-align:center;
+    font-family:Arial;
+    background:#ffdde1;
+    margin-top:150px;
+}
+
+button{
+    padding:15px 30px;
+    font-size:18px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+#yes{
+    background:#ff4d6d;
+    color:white;
+}
+
+#no{
+    background:#444;
+    color:white;
+}
+</style>
+
+<script>
+function yesClicked(){
+    document.body.innerHTML="<h1>Yayyy ❤️ She said YES!</h1>";
+}
+
+function moveNo(){
+    var btn = document.getElementById("no");
+    btn.style.position="absolute";
+    btn.style.top=Math.random()*500+"px";
+    btn.style.left=Math.random()*500+"px";
+}
+</script>
+
+</head>
+
+<body>
+
+<h1>Will you be my Twinnig? ❤️</h1>
+
+<button id="yes" onclick="yesClicked()">Yes</button>
+<button id="no" onmouseover="moveNo()">No</button>
+
+</body>
+</html>
